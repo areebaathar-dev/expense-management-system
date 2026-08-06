@@ -11,7 +11,7 @@ $budget = $conn->query("SELECT budget_limit FROM budgets WHERE user_id=$uid AND 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.31/jspdf.plugin.autotable.min.js"></script>
-<title>Monthly Report - Expense Management</title>
+<title>Monthly Report - Expense Management System</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
 body{font-family: 'Inter', sans-serif; background: #f5f7fa; transition: all 0.3s}

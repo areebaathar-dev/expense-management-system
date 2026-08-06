@@ -264,7 +264,7 @@ body{
 <div class="container-fluid px-4">
   <a class="navbar-brand fw-bold d-flex align-items-center gap-2">
     <i class="fa fa-wallet text-primary"></i>
-    <span class="d-none d-md-inline">Expense Management</span>
+    <span class="d-none d-md-inline">Expense Management System</span>
     <span class="d-md-none">EMS</span>
   </a>
   <div class="d-flex align-items-center gap-2">
